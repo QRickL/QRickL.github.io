@@ -8,7 +8,7 @@ const education = [
   {
     degree: "University of Waterloo",
     school: "Bachelor's Degree, Computer Science and Statistics",
-    year: "Sep 2023 — Apr 2027",
+    year: "Sep 2023 — Apr 2028",
     gpa: "3.96/4.0",
     logo: "/images/uwaterloo-logo.jpg",
     campusPhoto: "/images/uwaterloo-campus.jpg",
